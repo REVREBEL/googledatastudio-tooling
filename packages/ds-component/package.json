@@ -63,6 +63,6 @@
     "component"
   ],
   "dependencies": {
-    "yarn": "^1.22.19"
+    "core-util-is": "^1.0.3"
   }
 }
